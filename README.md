@@ -106,7 +106,7 @@ Before that, I built perception and localization software (**Visual / Visual-Ine
 
 | Year | Award | Project |
 |:--:|:--|:--|
-| 2026 | **CES Innovation Awards Honoree** — Construction & Industrial Tech | Multi-camera Lightweight SLAM Device |
+| 2026 | **CES Innovation Awards Honoree** — Construction & Industrial Tech | Multi-camera Lightweight SLAM Device(Team with JBNU AI Robotics LAB) |
 | 2023 | **Grand Prize** — JBNU Self-Design Contest (President's Award) | 4-DOF Cooperative Robot |
 | 2023 | **Bronze Prize** — JBNU Capstone Design Contest | Omnidirectional Mobile Manipulator for Tomato Harvesting |
 | 2022 | **Silver Prize** — Hanium ICT Mentoring Contest (IITP President's Award) | PuryBot: AI Autonomous Air Purifier |
